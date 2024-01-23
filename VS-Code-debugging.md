@@ -1,7 +1,7 @@
 To hook up debugging via vscode, create a .vscode folder in the root project directory.  Add one of the following two configurations into a file called 'launch.json' in that .vscode directory.
 
 master branch
-`{
+{
 // Use IntelliSense to learn about possible attributes.
 // Hover to view descriptions of existing attributes.
 // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
@@ -33,4 +33,4 @@ master branch
       "configurations": ["Main", "Renderer"],
     }
   ]
-}`
+}
